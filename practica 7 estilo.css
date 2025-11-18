@@ -1,0 +1,217 @@
+/* Selector universal aplicado a todos los elementos */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.55;
+}
+
+/* Fondo general para body con id sec_ppal */
+body#sec_ppal {
+  background: #faf7ff; /* Lila ultra suave */
+  color: #2b2d42;
+}
+
+/* Estilo para la cabecera principal */
+header.cab_ppal {
+  background: linear-gradient(135deg, #5a189a, #7b2cbf);
+  color: #fff;
+  text-align: center;
+  padding: 32px 14px;
+  box-shadow: 0 2px 10px rgba(90, 24, 154, .28);
+}
+
+/* Estilo para h1 descendiente directo de la cabecera principal */
+header.cab_ppal > h1 {
+  font-size: 3.5rem;
+  letter-spacing: 1.5px;
+}
+
+/* Estilo para subtítulo en cabecera principal */
+header.cab_ppal .subtitulo {
+  margin-top: 6px;
+  font-size: 1rem;
+  color: #f5e9ff; /* MUY visible sobre el fondo */
+  opacity: 0.95;
+}
+
+/* Estilos añadidos para el contenedor y imagen de la cabecera */
+.imagen-contenedor {
+  background: #e0c3fc; /* Tono más suave del color de cab_ppal */
+  margin: 25px;
+  padding: 15px;
+}
+
+.imagen-cabecera {
+  width: 80%;
+  display: block;
+  margin: 15px auto;
+}
+
+/* Estilo para la barra de navegación */
+nav.menu {
+  background: #9d4edd; /* Morado suave distinto al header */
+  border-bottom: 2px solid #7b2cbf;
+}
+
+/* Estilo para ul descendiente de la barra de navegación */
+nav.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 8px 0;
+}
+
+/* Estilo para li descendiente de la barra de navegación */
+nav.menu li {
+  display: inline-block;
+}
+
+/* Estilo para li adyacentes en la barra de navegación */
+nav.menu li + li {
+  margin-left: 16px;
+}
+
+/* Estilo para a descendiente de la barra de navegación */
+nav.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color .2s, color .2s, transform .08s;
+}
+
+/* Estilo hover para enlaces en barra de navegación */
+nav.menu a:hover {
+  background: #f0ecff;
+  color: #5a189a;
+  transform: translateY(-2px);
+}
+
+main.contenedor {
+  /* Ancho establecido con min() */
+  width: min(1100px, 92%);
+  margin: 30px auto 40px;
+  display: grid;
+  gap: 22px;
+}
+
+/* Estilo para elementos con clase card */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 2px 12px rgba(123, 44, 191, .12);
+  border-left: 6px solid #7b2cbf;
+}
+
+/* Estilo para h2 */
+h2 {
+  color: #5a189a;
+  margin-bottom: 6px;
+  font-size: 1.5rem;
+}
+
+/* Estilo para h3 */
+h3 {
+  color: #7b2cbf;
+  margin: 6px 0 12px;
+  font-size: 1.25rem;
+}
+
+/* Estilo para h3 justo después de h2 */
+h2 + h3 {
+  color: #0a9396;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+/* Estilo para strong hijo directo de h3 */
+h3 > strong {
+  background: #94d2bd;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Estilo para strong dentro de span dentro de h3 */
+h3 span strong {
+  color: #ae2012;
+}
+
+/* Estilo para párrafos */
+p {
+  margin: 10px 0;
+  color: #2b2d42;
+}
+
+/* Estilo para em hijo directo de h2 en #primero */
+#primero h2 > em {
+  background: #e0c3fc;
+  padding: 0 6px;
+  border-radius: 4px;
+  color: #3a0ca3;
+}
+
+a.enlace-externo {
+  font-weight: 700;
+  color: #7b2cbf;
+}
+
+em.especial {
+  background: #000;
+  color: #ffea00;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.normal span {
+  font-weight: 700;
+  color: #5a189a;
+}
+
+/* Estilo para span de clase resalte */
+.resalte {
+  background-color: #FCF7AC;
+}
+
+.color_fondo {
+  background: #f0ecff;
+  border-left: 5px solid #7b2cbf;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+/* Estilo para enlaces hijos directos de p en #segundo */
+#segundo p > a {
+  text-transform: uppercase;
+  color: #0a9396;
+}
+
+.lead {
+  font-size: 1.1rem;
+  color: #5a189a;
+}
+
+/* Estilo para footer.pie con texto centrado */
+footer.pie {
+  text-align: center;
+  color: #fff; /* Color blanco */
+  background: #5a189a;
+  padding: 18px 10px;
+  margin-top: 30px;
+  font-size: .95rem;
+  border-top: 3px solid #7b2cbf;
+}
+
+/* Estilo para enlaces en footer.pie para forzar color blanco y grosor */
+footer.pie a {
+  color: white;
+  font-weight: 700;
+}
+
+/* Estilo para enlaces visitados en footer.pie */
+footer.pie a:visited {
+  color: #d9d9d9;        /* gris claro cuando ha sido visitado */
+}

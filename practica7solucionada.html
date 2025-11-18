@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica 7: Elementos HTML y selectores CSS</title>
+  <link rel="stylesheet" href="miestilo.css">
+  <style>
+ {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.55;
+}
+
+/* Fondo general para body con id sec_ppal */
+body#sec_ppal {
+  background: #faf7ff; /* Lila ultra suave */
+  color: #2b2d42;
+}
+
+/* Estilo para la cabecera principal */
+header.cab_ppal {
+  background: linear-gradient(135deg, #5a189a, #7b2cbf);
+  color: #fff;
+  text-align: center;
+  padding: 32px 14px;
+  box-shadow: 0 2px 10px rgba(90, 24, 154, .28);
+}
+
+/* Estilo para h1 descendiente directo de la cabecera principal */
+header.cab_ppal > h1 {
+  font-size: 3.5rem;
+  letter-spacing: 1.5px;
+}
+
+/* Estilo para subtítulo en cabecera principal */
+header.cab_ppal .subtitulo {
+  margin-top: 6px;
+  font-size: 1rem;
+  color: #f5e9ff; /* MUY visible sobre el fondo */
+  opacity: 0.95;
+}
+
+/* Estilos añadidos para el contenedor y imagen de la cabecera */
+.imagen-contenedor {
+  background: #e0c3fc; /* Tono más suave del color de cab_ppal */
+  margin: 25px;
+  padding: 15px;
+}
+
+.imagen-cabecera {
+  width: 80%;
+  display: block;
+  margin: 15px auto;
+}
+
+/* Estilo para la barra de navegación */
+nav.menu {
+  background: #9d4edd; /* Morado suave distinto al header */
+  border-bottom: 2px solid #7b2cbf;
+}
+
+/* Estilo para ul descendiente de la barra de navegación */
+nav.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 8px 0;
+}
+
+/* Estilo para li descendiente de la barra de navegación */
+nav.menu li {
+  display: inline-block;
+}
+
+/* Estilo para li adyacentes en la barra de navegación */
+nav.menu li + li {
+  margin-left: 16px;
+}
+
+/* Estilo para a descendiente de la barra de navegación */
+nav.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color .2s, color .2s, transform .08s;
+}
+
+/* Estilo hover para enlaces en barra de navegación */
+nav.menu a:hover {
+  background: #f0ecff;
+  color: #5a189a;
+  transform: translateY(-2px);
+}
+
+main.contenedor {
+  /* Ancho establecido con min() */
+  width: min(1100px, 92%);
+  margin: 30px auto 40px;
+  display: grid;
+  gap: 22px;
+}
+
+/* Estilo para elementos con clase card */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 2px 12px rgba(123, 44, 191, .12);
+  border-left: 6px solid #7b2cbf;
+}
+
+/* Estilo para h2 */
+h2 {
+  color: #5a189a;
+  margin-bottom: 6px;
+  font-size: 1.5rem;
+}
+
+/* Estilo para h3 */
+h3 {
+  color: #7b2cbf;
+  margin: 6px 0 12px;
+  font-size: 1.25rem;
+}
+
+/* Estilo para h3 justo después de h2 */
+h2 + h3 {
+  color: #0a9396;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+/* Estilo para strong hijo directo de h3 */
+h3 > strong {
+  background: #94d2bd;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Estilo para strong dentro de span dentro de h3 */
+h3 span strong {
+  color: #ae2012;
+}
+
+/* Estilo para párrafos */
+p {
+  margin: 10px 0;
+  color: #2b2d42;
+}
+
+/* Estilo para em hijo directo de h2 en #primero */
+#primero h2 > em {
+  background: #e0c3fc;
+  padding: 0 6px;
+  border-radius: 4px;
+  color: #3a0ca3;
+}
+
+a.enlace-externo {
+  font-weight: 700;
+  color: #7b2cbf;
+}
+
+em.especial {
+  background: #000;
+  color: #ffea00;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.normal span {
+  font-weight: 700;
+  color: #5a189a;
+}
+
+/* Estilo para span de clase resalte */
+.resalte {
+  background-color: #FCF7AC;
+}
+
+.color_fondo {
+  background: #f0ecff;
+  border-left: 5px solid #7b2cbf;
+  padding: 10px 12px;
+
+#segundo p > a {
+  text-transform: uppercase;
+  color: #0a9396;
+}
+
+.lead {
+  font-size: 1.1rem;
+  color: #5a189a;
+}
+
+/* Estilo para footer.pie con texto centrado */
+footer.pie {
+  text-align: center;
+  color: #fff; 
+  background: #5a189a;
+  padding: 18px 10px;
+  margin-top: 30px;
+  font-size: .95rem;
+  border-top: 3px solid #7b2cbf;
+}
+
+/* Estilo para enlaces en footer.pie para forzar color blanco y grosor */
+footer.pie a {
+  color: white;
+  font-weight: 700;
+}
+
+/* Estilo para enlaces visitados en footer.pie */
+footer.pie a:visited {
+  color: #d9d9d9;      
+}
+  </style>
+</head>
+
+<!-- Id añadido al body -->
+<body id="sec_ppal">
+
+  <!-- Cabecera principal añadida con clase cab_ppal, título, subtítulo, y contenedor de imagen -->
+  <header class="cab_ppal">
+    <h1>Práctica 7: Elementos HTML y selectores CSS</h1>
+    <p class="subtitulo">Tipo, universal, descendiente, clase, id, hijo, adyacente y combinaciones.</p>
+    <div class="imagen-contenedor">
+      <img src="imagen.jpg" alt="Imagen de ejemplo para la cabecera" class="imagen-cabecera">
+    </div>
+  </header>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="#primero">Primero</a></li>
+      <li><a href="#segundo">Segundo</a></li>
+      <li><a href="#tercero">Tercero</a></li>
+    </ul>
+  </nav>
+
+  <main class="contenedor">
+    <section id="primero" class="card">
+      <h2>Sección 1 <em>(descendientes)</em></h2>
+      <h3>Subtítulo <strong>directo</strong> en h3</h3>
+
+      <p>
+        <a href="https://www.htmlquick.com/es/tutorials.html" class="enlace-externo">HTML &amp; CSS: Tutoriales</a>
+      </p>
+      <p>
+        <a href="https://es.lipsum.com/">Lorem Ipsum</a> es simplemente texto de relleno.
+        <em>Este <span class="resalte">énfasis</span> está dentro de un párrafo.</em>
+      </p>
+
+      <p class="nota color_fondo">
+        Este párrafo usa la clase <code>.color_fondo</code>.
+      </p>
+    </section>
+
+    <section id="segundo" class="card normal">
+      <h2>Sección 2 <em>(selectores descendientes)</em></h2>
+      <h3>Subtítulo con <span><strong>strong no directo</strong></span></h3>
+
+      <!-- Enlace añadido con target="_blank" -->
+      <p>
+        Texto con <em class="especial">énfasis especial</em> y un <span>span normal</span>, además de un <a href="https://es.wikipedia.org/wiki/Imprenta" target="_blank">enlace</a>.
+      </p>
+
+      <p>
+        Otro párrafo con <em class="especial">énfasis especial</em> y un
+        <span class="resalte">span resaltado</span>.
+      </p>
+    </section>
+
+    <!-- Clase card añadida a la sección #tercero -->
+    <section id="tercero" class="card">
+      <h2>Sección 3</h2>
+      <h3>Selectores de hermano adyacente</h3>
+
+      <p class="lead">
+        Aquí probamos el selector <code>h2 + h3</code> y diferencias entre hijo directo y descendiente.
+      </p>
+
+      <p>
+        También combinaciones como <code>#primero p a</code>, <code>.normal span</code> o
+        <code>section#segundo p > a</code>.
+      </p>
+    </section>
+  </main>
+
+  <!-- Funcionalidad de ir al top añadida con enlace al id del body -->
+  <footer class="pie">
+    <a href="#sec_ppal"><p>&copy; 2025 — 1º DAM, IES Saladillo</p></a>
+  </footer>
+
+</body>
+</html>
